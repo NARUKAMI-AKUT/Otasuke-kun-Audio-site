@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー — 音響お助けくん</title>
+  <style>
+    :root {
+      --bg: #050e17;
+      --surface: #0d1f30;
+      --accent: #f5a623;
+      --text: #e8eaf0;
+      --muted: #8090a0;
+      --border: #1e3044;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif;
+      line-height: 1.75;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 3rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); }
+    .app-name { color: var(--accent); font-size: 1.1rem; letter-spacing: 0.1em; font-weight: 600; margin-bottom: 0.5rem; }
+    h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .updated { color: var(--muted); font-size: 0.875rem; }
+    section { margin-bottom: 2.5rem; }
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent);
+      border-left: 3px solid var(--accent);
+      padding-left: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    p { margin-bottom: 0.75rem; }
+    ul { padding-left: 1.5rem; margin-bottom: 0.75rem; }
+    li { margin-bottom: 0.4rem; }
+    .table-wrap { overflow-x: auto; margin-bottom: 0.75rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th { background: var(--surface); color: var(--accent); font-weight: 600; text-align: left; padding: 0.6rem 0.75rem; border: 1px solid var(--border); }
+    td { padding: 0.6rem 0.75rem; border: 1px solid var(--border); vertical-align: top; }
+    tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .lang-divider { border: none; border-top: 2px solid var(--border); margin: 3rem 0; }
+    .lang-label { text-align: center; color: var(--muted); font-size: 0.8rem; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 2rem; }
+    footer { text-align: center; color: var(--muted); font-size: 0.8rem; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- ── 日本語 ── -->
+  <header>
+    <div class="app-name">音響お助けくん</div>
+    <h1>プライバシーポリシー / 免責事項</h1>
+    <p class="updated">最終更新: 2026年12月8日</p>
+  </header>
+
+  <section>
+    <h2>1. はじめに</h2>
+    <p>音響お助けくん（以下「本アプリ」）は、NARUKAMI AKUT が提供する、音響の現場で使う資料と計算のアプリです。コネクタのピンアサイン・結線図・資料・計算機は、端末の中のデータだけで動きます。本ポリシーは、本アプリがどのような情報を扱うかを説明します。</p>
+  </section>
+
+  <section>
+    <h2>2. 収集する情報</h2>
+    <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>情報の種類</th><th>用途</th><th>外部送信</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>アプリ設定（言語・画面の明るさの自動調整など）・広告の解除を購入済みかどうか</td>
+          <td>設定と購入状態の保存</td>
+          <td>なし（端末内のみ）</td>
+        </tr>
+        <tr>
+          <td>周りの明るさ（光センサー）</td>
+          <td>「明るさの自動調整」がオンのとき、画面の明るさを合わせる</td>
+          <td>なし（端末内のみ。保存もしません）</td>
+        </tr>
+        <tr>
+          <td>クラッシュ情報</td>
+          <td>不具合の検出・修正（Firebase Crashlytics）</td>
+          <td>あり（Google）</td>
+        </tr>
+        <tr>
+          <td>利用統計（アプリインスタンス ID・利用状況）</td>
+          <td>機能改善のための利用状況の把握（Firebase Analytics）</td>
+          <td>あり（Google）</td>
+        </tr>
+        <tr>
+          <td>アップデートの確認（Firebase のインストール ID）</td>
+          <td>新しい版が出ているかを確かめる（Firebase Remote Config）</td>
+          <td>あり（Google）</td>
+        </tr>
+        <tr>
+          <td>広告識別子</td>
+          <td>広告配信（Google AdMob）</td>
+          <td>あり（Google）</td>
+        </tr>
+        <tr>
+          <td>購入の情報</td>
+          <td>広告の解除の購入（Google Play の課金）</td>
+          <td>あり（Google。支払い情報は Google が扱い、開発者は受け取りません）</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p>本アプリはアカウント登録・ログイン機能を持たず、氏名・メールアドレス等の個人識別情報を収集しません。位置情報・カメラ・マイク・連絡先は使用しません。</p>
+    <p>クラッシュ情報と利用統計は、アプリの「設定」→「クラッシュレポートと利用状況の送信」をオフにすると送信しません。</p>
+  </section>
+
+  <section>
+    <h2>3. 第三者サービス</h2>
+    <p>本アプリは以下の Google のサービスを利用しています。各サービスの個人情報の取り扱いについては、Google のプライバシーポリシーをご確認ください。</p>
+    <ul>
+      <li><strong>Firebase Crashlytics</strong> — クラッシュレポートの収集</li>
+      <li><strong>Firebase Analytics</strong> — 利用統計</li>
+      <li><strong>Firebase Remote Config</strong> — アップデートの確認</li>
+      <li><strong>Google AdMob</strong> — 広告配信（広告を解除していない場合）</li>
+      <li><strong>Google Play の課金</strong> — 広告の解除の購入</li>
+    </ul>
+    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー →</a></p>
+  </section>
+
+  <section>
+    <h2>4. 欧州経済領域（EEA）・英国・スイスにお住まいの方へ</h2>
+    <p>これらの地域のお客様には、初回起動時に Google の同意管理（User Messaging Platform）による同意の画面を表示します。次の処理は、お客様の同意に基づいて行います（GDPR 第6条第1項(a)）。</p>
+    <ul>
+      <li>端末への情報の保存と読み取り（広告識別子・アナリティクスのアプリインスタンス ID）</li>
+      <li>パーソナライズ広告の配信と、広告の効果測定（Google AdMob）</li>
+      <li>利用統計の収集（Firebase Analytics）</li>
+    </ul>
+    <p>同意いただけない場合も本アプリはご利用いただけます。その場合、パーソナライズされない広告か制限付きの広告を表示し（広告が表示されないこともあります）、アナリティクスは Cookie や識別子を使わない形でのみ動作します。</p>
+    <p>クラッシュ情報（Firebase Crashlytics）は、不具合を直してアプリを安全に動かすための正当な利益に基づいて収集します（GDPR 第6条第1項(f)）。</p>
+    <p><strong>同意の変更・撤回:</strong> アプリの「設定」→「プライバシーの設定」から、いつでも変更・撤回できます。</p>
+    <p><strong>お客様の権利:</strong> ご自身のデータへのアクセス、訂正、消去、処理の制限、異議申し立て、データポータビリティ、同意の撤回、お住まいの国の監督機関への苦情申し立ての権利があります。本アプリは氏名やメールアドレスなどを持たないため、開発者の手元でお客様を特定できる情報はありません。Google が処理するデータについては、下記の連絡先または Google のプライバシーポリシーに記載の方法でご依頼ください。</p>
+    <p>データは Google のサーバー（欧州経済領域の外を含む）で処理されることがあります。</p>
+  </section>
+
+  <section>
+    <h2>5. 米国の州（カリフォルニア州など）にお住まいの方へ</h2>
+    <p>本アプリは、個人情報を金銭と引き換えに販売していません。ただし、広告の配信と効果測定のために、次の情報を Google と共有しています。これはカリフォルニア州消費者プライバシー法（CCPA／CPRA）など一部の州の法律で、個人情報の「販売」または「共有」（クロスコンテキスト行動広告）にあたる場合があります。</p>
+    <ul>
+      <li>識別子（広告識別子、アナリティクスのアプリインスタンス ID）</li>
+      <li>インターネットその他のネットワーク上の活動（アプリの利用状況）</li>
+      <li>おおよその位置（IP アドレスから推定されるもの）</li>
+    </ul>
+    <p><strong>オプトアウト:</strong> アプリの「設定」→「プライバシーの設定」から、個人情報の販売・共有をしないよう選べます。選んだ後はパーソナライズされない広告を表示します。権利を行使されたことを理由に、サービスで不利益な扱いをすることはありません。</p>
+  </section>
+
+  <section>
+    <h2>6. 免責事項</h2>
+    <p>本アプリが表示するピンアサイン・結線図・ケーブルとコネクタの適合・寸法・色の表・計算結果などは、規格やメーカーの資料などをもとにまとめた参考情報です。正確性・最新性を保証するものではありません。機器やケーブル・コネクタは製品ごとに異なることがあるため、作業の前に必ずメーカーの資料や機器の表示でご確認ください。</p>
+    <p>電気工事や非常放送設備などの工事は、法令に従い、必要な資格を持つ方が行ってください。</p>
+    <p>本アプリの使用、または本アプリの情報をもとにした作業によって生じた機器の故障・事故・その他いかなる損害についても、開発者は一切の責任を負いません。</p>
+    <p>本アプリは現状有姿（as-is）で提供されます。動作の継続性・正確性・特定目的への適合性について、明示・黙示を問わず一切保証しません。</p>
+  </section>
+
+  <section>
+    <h2>7. 子どものプライバシー</h2>
+    <p>本アプリは13歳未満のお子様を対象としていません。意図せず13歳未満の方の情報を収集していた場合は、下記の連絡先までお知らせください。</p>
+  </section>
+
+  <section>
+    <h2>8. ポリシーの変更</h2>
+    <p>本ポリシーは予告なく変更される場合があります。変更後のポリシーはこのページに掲載し、最終更新日を更新します。</p>
+  </section>
+
+  <section>
+    <h2>9. お問い合わせ</h2>
+    <p>プライバシーに関するご質問は下記までご連絡ください。</p>
+    <p><a href="mailto:narukami.dev@gmail.com">narukami.dev@gmail.com</a></p>
+  </section>
+
+  <hr class="lang-divider">
+  <p class="lang-label">English</p>
+
+  <!-- ── English ── -->
+  <section>
+    <h2>Privacy Policy &amp; Disclaimer</h2>
+    <p>Otasuke-kun Audio — Last updated: December 8, 2026</p>
+  </section>
+
+  <section>
+    <h2>1. Overview</h2>
+    <p>Otasuke-kun Audio is a reference and calculator app for audio professionals, developed by NARUKAMI AKUT. Connector pinouts, wiring diagrams, reference tables, and calculators work entirely from data stored in the app. This policy explains how the app handles information.</p>
+  </section>
+
+  <section>
+    <h2>2. Information We Collect</h2>
+    <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Data Type</th><th>Purpose</th><th>Transmitted</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>App settings (language, auto brightness, etc.) and whether you have purchased ad removal</td>
+          <td>Storing settings and purchase status</td>
+          <td>No (on-device only)</td>
+        </tr>
+        <tr>
+          <td>Ambient light (light sensor)</td>
+          <td>Adjusting screen brightness when "Auto brightness" is on</td>
+          <td>No (on-device only; not stored)</td>
+        </tr>
+        <tr>
+          <td>Crash reports</td>
+          <td>Bug detection and fixes (Firebase Crashlytics)</td>
+          <td>Yes (Google)</td>
+        </tr>
+        <tr>
+          <td>Usage statistics (app instance ID, app usage)</td>
+          <td>Understanding how the app is used to improve it (Firebase Analytics)</td>
+          <td>Yes (Google)</td>
+        </tr>
+        <tr>
+          <td>Update check (Firebase installation ID)</td>
+          <td>Checking whether a new version is available (Firebase Remote Config)</td>
+          <td>Yes (Google)</td>
+        </tr>
+        <tr>
+          <td>Advertising identifier</td>
+          <td>Ad delivery (Google AdMob)</td>
+          <td>Yes (Google)</td>
+        </tr>
+        <tr>
+          <td>Purchase information</td>
+          <td>Purchasing ad removal (Google Play Billing)</td>
+          <td>Yes (Google; payment details are handled by Google and never received by the developer)</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p>The app does not require an account or login and does not collect personally identifiable information such as name or email address. It does not use location, camera, microphone, or contacts.</p>
+    <p>You can stop sending crash reports and usage statistics by turning off Settings → "Send crash reports and usage data" in the app.</p>
+  </section>
+
+  <section>
+    <h2>3. Third-Party Services</h2>
+    <p>The app uses the following Google services. Please refer to Google's Privacy Policy for details on how they handle data.</p>
+    <ul>
+      <li><strong>Firebase Crashlytics</strong> — crash report collection</li>
+      <li><strong>Firebase Analytics</strong> — usage statistics</li>
+      <li><strong>Firebase Remote Config</strong> — update check</li>
+      <li><strong>Google AdMob</strong> — ad delivery (unless you have removed ads)</li>
+      <li><strong>Google Play Billing</strong> — purchasing ad removal</li>
+    </ul>
+    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy →</a></p>
+  </section>
+
+  <section>
+    <h2>4. Users in the European Economic Area (EEA), the UK and Switzerland</h2>
+    <p>If you are in these regions, the app shows a consent message from Google's User Messaging Platform on first launch. The following processing is based on your consent (GDPR Art. 6(1)(a)):</p>
+    <ul>
+      <li>Storing and accessing information on your device (advertising ID, analytics app instance ID)</li>
+      <li>Personalized ads and ad measurement (Google AdMob)</li>
+      <li>Collecting usage statistics (Firebase Analytics)</li>
+    </ul>
+    <p>You can use the app without consenting; in that case the app shows non-personalized or limited ads (or no ads) and analytics runs only without cookies or identifiers.</p>
+    <p>Crash reports (Firebase Crashlytics) are collected on the basis of our legitimate interest in fixing bugs and keeping the app working safely (GDPR Art. 6(1)(f)).</p>
+    <p><strong>Changing or withdrawing consent:</strong> open the app's Settings → Privacy settings at any time.</p>
+    <p><strong>Your rights:</strong> you have the right to access, rectify and erase your data, to restrict or object to processing, to data portability, to withdraw consent, and to lodge a complaint with your local supervisory authority. The app holds no name, email address or similar information, so the developer has no data that identifies you. For data processed by Google, contact us at the address below or use the methods described in Google's Privacy Policy.</p>
+    <p>Data may be processed on Google's servers, including servers outside the EEA.</p>
+  </section>
+
+  <section>
+    <h2>5. Users in U.S. States (California and others)</h2>
+    <p>We do not sell personal information for money. However, we share the following information with Google for ad delivery and ad measurement, which may count as a "sale" or "sharing" (cross-context behavioral advertising) of personal information under some state laws such as the California Consumer Privacy Act (CCPA/CPRA):</p>
+    <ul>
+      <li>Identifiers (advertising ID, analytics app instance ID)</li>
+      <li>Internet or other network activity (app usage)</li>
+      <li>Approximate location (inferred from IP address)</li>
+    </ul>
+    <p><strong>Opting out:</strong> open the app's Settings → Privacy settings to opt out of the sale or sharing of your personal information. After you opt out, the app shows non-personalized ads. We will not discriminate against you for exercising your rights.</p>
+  </section>
+
+  <section>
+    <h2>6. Disclaimer</h2>
+    <p>Pinouts, wiring diagrams, cable and connector compatibility, dimensions, color codes, calculation results, and other information shown in this app are reference information compiled from standards, manufacturers' documents, and similar sources. Their accuracy and currency are not guaranteed. Equipment, cables, and connectors can differ between products, so always check the manufacturer's documentation or the markings on the equipment before working.</p>
+    <p>Electrical work and work on emergency public address systems must be carried out by qualified persons in accordance with applicable laws.</p>
+    <p>The developer assumes no liability for any equipment failure, accident, or other loss arising from the use of this app or from work based on its information.</p>
+    <p>This app is provided "as is" without warranties of any kind, express or implied, including but not limited to accuracy, fitness for a particular purpose, or uninterrupted operation.</p>
+  </section>
+
+  <section>
+    <h2>7. Children's Privacy</h2>
+    <p>This app is not directed at children under 13. If we become aware that we have inadvertently collected information from a child under 13, please contact us at the address below.</p>
+  </section>
+
+  <section>
+    <h2>8. Changes to This Policy</h2>
+    <p>We may update this policy at any time. Changes will be posted on this page with an updated date.</p>
+  </section>
+
+  <section>
+    <h2>9. Contact</h2>
+    <p><a href="mailto:narukami.dev@gmail.com">narukami.dev@gmail.com</a></p>
+  </section>
+
+  <footer>
+    &copy; 2026 NARUKAMI AKUT — 音響お助けくん / Otasuke-kun Audio
+  </footer>
+
+</div>
+</body>
+</html>
